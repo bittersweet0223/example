@@ -1,4 +1,4 @@
-# RSA 密钥分发 + DES 聊天（lab2）
+# RSA 密钥分发 + DES 聊天（lab2）修改
 
 ## 概述
 本实验在 lab1 的 DES TCP 聊天基础上扩展：
